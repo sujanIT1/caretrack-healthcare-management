@@ -13,8 +13,8 @@ const pool = mysql.createPool({
     connectionLimit: 10,
     queueLimit: 0,
 
-    allowPublicKeyRetrieval: true //This option permits the MySQL client to retrieve the server's public key during authentication. It is acceptable as a local development workaround, but use TLS or a trusted server key in production.
-
+    allowPublicKeyRetrieval: true
 });
 
 module.exports = pool;
+
